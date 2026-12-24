@@ -1,71 +1,63 @@
-<h2>Hi 👋! My name is Aditya S<br>
-I'm a Year 4 CS Student with a passion in the fields of AI and ML</h2>
+<h1>Hi 👋, I'm Aditya</h1>
+
+I'm a robotics and deployment engineer at Canopy and a research intern at Heriot-Watt University Dubai. I work on perception, LiDAR processing and edge deployment for autonomous systems.
+
+I graduated in 2026 with a First Class BSc in Computer Science (AI) from Heriot-Watt University Dubai.
+
+I'm open to hearing from labs working on perception, edge AI, LiDAR processing or multi-robot systems.
 
 ###
 
-<!-- <details>
-        <summary><h3>Github Stats ⚡</h3></summary>
-        <div>
-                <img src="https://github-readme-stats.vercel.app/api/top-langs?username=adityashibu&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-                <img src="https://github-readme-stats.vercel.app/api?username=adityashibu&show_icons=true&theme=dracula" height="150" alt="languages graph"  />
-        </div>
-</details> -->
+<!-- ## What I'm up to
+
+- **Canopy**: full time, robotics and computer vision deployment
+- **Heriot-Watt University Dubai**: research intern, building AI forecasting models for energy-harvesting roof tiles (EcoGen Envelopes)
+- **LAIRR**: drone swarm research
 
 ###
 
-<h1>What I know</h1>
+## Selected work
 
-<h3>Frontend</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,threejs"/>
-</p>
+- **[LiZIP](https://github.com/HWUDLabAIRoboticsResearch/LiZIP)**: my bachelor's thesis, an auto-regressive neural compression framework for LiDAR point clouds. The inference pipeline is written in C++ with custom CUDA kernels and TensorRT, and runs on a Jetson AGX Orin. Preprint on [arXiv](https://arxiv.org/abs/2603.23162).
+- **SkySim**: a ROS 2 simulation environment for controlling drone swarms with natural language and LLMs. Published at DAUS 2026.
+- **AUIIS**: drone swarms and ground robots working together to inspect underground infrastructure, funded by the Dubai RDI Fund.
+- **CILRS**: an imitation learning agent for urban driving in CARLA, built at NYU Abu Dhabi's CAIR lab.
+- **Atlas Racing**: led perception for a Formula Student autonomous vehicle team, which took 1st place in Real World AI.
 
-<h3>Backend</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=c,ocaml,js,py,java,express,nodejs"/>
-</p>
+### -->
 
-<h3>Databases</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase"/>
-</p>
+## Papers
 
-<h3>Deployments</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=githubactions,netlify,vercel,cloudflare"/>
-</p>
-
-<h3>Version Control</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=git,github,gitlab"/>
-</p>
-
-<h3>Tech Stacks</h3>
-<p>
-        <h5><b>MERN (MongoDB, ExpressJS, ReactJS, NodeJS)</b></h5>
-    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs"/>
-</p>
-
-<h3>Robotics</h3>
-<p>
-    <img src="https://skillicons.dev/icons?i=ros,ubuntu,windows,linux,unreal,pytorch,tensorflow,opencv,raspberrypi"/>
-</p>
+- LiZIP: An Auto-Regressive Compression Framework for LiDAR Point Clouds (arXiv preprint, 2026)
+- SkySim: A ROS2-Based Simulation Environment for Natural Language Control of Drone Swarms Using Large Language Models (DAUS 2026)
+- Simulating an Autonomous System in CARLA using ROS 2
 
 ###
 
-<h1>Certifications Completed</h1>
-<div style="display: flex; gap: 10px;">
-    <img src="./images/github-foundations.png" alt="GitHub Foundations Certification" height="90" style="vertical-align: top;" />
-    <img src="./images/deep-learning-essentials.png" alt="Deep Learning Essentials Certification" height="90" style="vertical-align: top;" />
-</div>
+## What I use
+
+<h3>Robotics and ML</h3>
+<p>
+    <img src="https://skillicons.dev/icons?i=ros,ubuntu,linux,pytorch,tensorflow,opencv,raspberrypi"/>
+</p>
+
+<h3>Languages</h3>
+<p>
+    <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ocaml"/>
+</p>
+
+<h3>Web and tools</h3>
+<p>
+    <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,threejs,mongodb,git,github,githubactions,vercel"/>
+</p>
+
+Also CUDA, TensorRT and NVIDIA Jetson.
 
 ###
 
-<h1>How to reach out to me</h1>
+## Get in touch
+
 <div style="text-decoration:none">
-  <a href="https://www.instagram.com/adwii.iii/" target="_blank" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=instagram"/>
-  </a>
   <a href="https://www.linkedin.com/in/adityashibu/" target="_blank" style="text-decoration:none">
     <img src="https://skillicons.dev/icons?i=linkedin"/>
   </a>
@@ -74,8 +66,5 @@ I'm a Year 4 CS Student with a passion in the fields of AI and ML</h2>
   </a>
 </div>
 <br>
-<br>
 
-![](https://komarev.com/ghpvc/?username=adityashibu&abbreviated=true&color=blueviolet)
-
-![](https://hit.yhype.me/github/profile?account_id=142483873)
+More on my work, live GitHub metrics and project demos: [adityashibu.vercel.app](https://adityashibu.vercel.app)
